@@ -1,11 +1,67 @@
-# 💫 About Me:
-💻 Full-Stack Software Engineer with 4+ years of experience building scalable web, cloud, and distributed applications.<br><br>🔭 I’m currently working on cloud-native full-stack applications, event-driven systems, and AI-enabled engineering solutions.<br><br>🤖 I’m building AI applications using Python, FastAPI, OpenAI APIs, RAG, PostgreSQL/pgvector, and agentic workflows.<br><br>☁️ I work with AWS, Docker, Kubernetes, Terraform, Kafka, CI/CD, and observability technologies.<br><br>🌱 I’m currently learning advanced AI agents, MCP, A2A architectures, LLM evaluation, distributed systems, and cloud architecture.<br><br>⚡ I enjoy building scalable, observable, testable, and reliable software systems.<br><br>🎓 M.S. in Computer Science | AWS Certified Developer – Associate
+<h1 align="center">Hi, I'm Rajeswari R 👋</h1>
 
+<h3 align="center">
+Software Engineer | Full-Stack • Backend • Frontend • Applied AI
+</h3>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/rayapati1203/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rayapati346@gmail.com) 
+<p align="center">
+Building scalable, reliable, and user-focused software across web, cloud, distributed systems, and AI-enabled applications.
+</p>
 
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Jest](https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white) ![Testing-Library](https://img.shields.io/badge/-TestingLibrary-%23E33332?style=for-the-badge&logo=testing-library&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=for-the-badge&logo=apachekafka) ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-FDEE21?style=for-the-badge&logo=apachespark&logoColor=black) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+<p align="center">
+  <img src="https://img.shields.io/badge/Open%20to-Software%20Engineering%20Opportunities-2ea44f?style=flat-square" alt="Open to Opportunities" />
+</p>
 
+---
 
+## 👩‍💻 About Me
+
+I'm a **Software Engineer with 4+ years of experience** building, integrating, deploying, and supporting modern web and cloud applications.
+
+I enjoy turning ideas and requirements into reliable software — from intuitive user interfaces and scalable APIs to cloud infrastructure, distributed workflows, automation, and AI-enabled features.
+
+I believe strong engineering is not just about knowing a particular framework. It's about **solving problems, learning quickly, writing maintainable code, understanding trade-offs, collaborating well, and taking ownership of what you build**.
+
+I'm naturally curious and enjoy continuously improving my skills by exploring new technologies, building projects, debugging difficult problems, and learning how systems work beyond the surface.
+
+🎓 **M.S. in Computer Science**  
+☁️ **AWS Certified Developer – Associate**  
+💼 **Actively seeking Software Engineering opportunities in the U.S.**
+
+---
+
+## 🛠️ Technical Skills
+
+| Area | Technologies |
+|---|---|
+| **Languages** | Java, Python, TypeScript, JavaScript, SQL |
+| **Frontend** | React, Angular, HTML5, CSS3, Responsive UI, Component Architecture |
+| **Backend** | Spring Boot, FastAPI, Django, Node.js, Express.js, REST APIs, Microservices |
+| **Cloud** | AWS, Azure, Serverless Architecture, Cloud-Native Applications |
+| **DevOps** | Docker, Kubernetes, Terraform, Jenkins, GitHub Actions, CI/CD, Linux |
+| **Data** | PostgreSQL, MySQL, MongoDB, DynamoDB, Redis, SQL/NoSQL |
+| **Messaging** | Apache Kafka, AWS SQS, Event-Driven Architecture |
+| **Testing** | JUnit, Pytest, Jest, Unit Testing, Integration Testing, Regression Testing |
+| **Observability** | OpenTelemetry, CloudWatch, Splunk, Logging, Tracing, SLI/SLO Monitoring |
+| **AI Engineering** | OpenAI APIs, RAG, pgvector, Vector Search, AI Agents, Tool Calling, LLM Evaluation |
+| **Engineering** | System Design, API Design, Distributed Systems, Agile, Git, Code Review, Debugging |
+
+---
+
+## 📫 Reach Out to Me
+
+I'm always happy to connect regarding **software engineering opportunities, technical projects, or engineering conversations**.
+
+<p>
+  <a href="mailto:rayapati346@gmail.com">
+    <img src="https://img.shields.io/badge/Email-rayapati346%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
+
+**rayapati346@gmail.com**
+
+---
+
+<p align="center">
+  <i>Always learning. Always building. Always improving.</i>
+</p>
