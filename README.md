@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Rajeswari R 👋</h1>
+<h1 align="center">Hi, I'm Rajeswari  👋</h1>
 
 <h3 align="center">
 Software Engineer | Full-Stack • Backend • Frontend • Applied AI
@@ -57,8 +57,6 @@ I'm always happy to connect regarding **software engineering opportunities, tech
     <img src="https://img.shields.io/badge/Email-rayapati346%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
-
-**rayapati346@gmail.com**
 
 ---
 
