@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.webp" alt="Rajeswari R — Full-Stack Engineer, Applied AI" width="100%">
+  <img src="./profile-banner.png" alt="Rajeswari R — Full-Stack Engineer, Applied AI" width="100%">
 </p>
 
 Hi, I'm Rajeswari. I'm a **Full-Stack Software Engineer** who enjoys building complete products — clean React interfaces, secure APIs, reliable databases, and cloud-ready services that solve real problems.
