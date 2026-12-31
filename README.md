@@ -1,65 +1,65 @@
-<h1 align="center">Hi, I'm Rajeswari  👋</h1>
+<p align="center">
+  <img src="./banner.webp" alt="Rajeswari R — Full-Stack Engineer, Applied AI" width="100%">
+</p>
 
-<h3 align="center">
-Software Engineer | Full-Stack • Backend • Frontend • Applied AI
-</h3>
+Hi, I'm Rajeswari. I'm a **Full-Stack Software Engineer** who enjoys building complete products — clean React interfaces, secure APIs, reliable databases, and cloud-ready services that solve real problems.
+
+With **4+ years of experience** across enterprise and product environments, I work mainly with **Java, React, Node.js, Python, and AWS**. I'm now growing toward **AI Engineer + Full Stack** roles, learning how to implement practical AI features through LLM integration, MCP/tool calling, and thoughtful product design.
 
 <p align="center">
-Building scalable, reliable, and user-focused software across web, cloud, distributed systems, and AI-enabled applications.
+  <a href="https://rayapati-professional-ai.lovable.app/"><img src="https://img.shields.io/badge/Portfolio-rayapati--professional--ai-0ea5a4?style=for-the-badge" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/rayapati1203/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Open%20to-Software%20Engineering%20Opportunities-2ea44f?style=flat-square" alt="Open to Opportunities" />
-</p>
+**What I build:** full-stack web applications, enterprise dashboards, secure API platforms, and AI-assisted tools that make complex workflows simpler.
 
----
+### What I work on
 
-## 👩‍💻 About Me
+- **Full-stack product engineering** — React/TypeScript frontends with Java/Spring Boot, Node.js, and Python services
+- **Applied AI implementation** — LLM-powered features, MCP/tool calling, AI agents, and human-friendly automation
+- **Reliable engineering** — performance, testing, security, observability, and clean, maintainable code
 
-I'm a **Software Engineer with 4+ years of experience** building, integrating, deploying, and supporting modern web and cloud applications.
+### Featured projects
 
-I enjoy turning ideas and requirements into reliable software — from intuitive user interfaces and scalable APIs to cloud infrastructure, distributed workflows, automation, and AI-enabled features.
+#### [AI Design-to-Code Generator](https://github.com/rayapati1200/dx-design-to-code)
+Turns a UI screenshot or Figma frame into React + Tailwind or HTML + CSS using Next.js, TypeScript, and a vision-capable AI model.
 
-I believe strong engineering is not just about knowing a particular framework. It's about **solving problems, learning quickly, writing maintainable code, understanding trade-offs, collaborating well, and taking ownership of what you build**.
+#### [Smart Student Performance Analyzer](https://github.com/rayapati1200/smart_student_performance_analyzer)
+Python/Flask application that predicts final grades, explains each prediction, and flags students who may need support. Built with Docker, CI, 109 tests, and 94% coverage.
 
-I'm naturally curious and enjoy continuously improving my skills by exploring new technologies, building projects, debugging difficult problems, and learning how systems work beyond the surface.
+#### Agentic Infrastructure Operations Assistant
+Java/Spring Boot, React, MongoDB, Docker, Kubernetes, and MCP tool services for service-health monitoring, incident triage, and access-permission workflows.
 
-🎓 **M.S. in Computer Science**  
-☁️ **AWS Certified Developer – Associate**  
-💼 **Actively seeking Software Engineering opportunities in the U.S.**
+#### [Professional Portfolio](https://rayapati-professional-ai.lovable.app/)
+My React + TypeScript portfolio, showcasing my experience, projects, and current technical direction.
 
----
+### TechStack I work with
 
-## 🛠️ Technical Skills
+**Languages & frameworks**  
+Java · TypeScript · JavaScript · Python · SQL · React · Spring Boot · Node.js · Express.js
 
-| Area | Technologies |
-|---|---|
-| **Languages** | Java, Python, TypeScript, JavaScript, SQL |
-| **Frontend** | React, Angular, HTML5, CSS3, Responsive UI, Component Architecture |
-| **Backend** | Spring Boot, FastAPI, Django, Node.js, Express.js, REST APIs, Microservices |
-| **Cloud** | AWS, Azure, Serverless Architecture, Cloud-Native Applications |
-| **DevOps** | Docker, Kubernetes, Terraform, Jenkins, GitHub Actions, CI/CD, Linux |
-| **Data** | PostgreSQL, MySQL, MongoDB, DynamoDB, Redis, SQL/NoSQL |
-| **Messaging** | Apache Kafka, AWS SQS, Event-Driven Architecture |
-| **Testing** | JUnit, Pytest, Jest, Unit Testing, Integration Testing, Regression Testing |
-| **Observability** | OpenTelemetry, CloudWatch, Splunk, Logging, Tracing, SLI/SLO Monitoring |
-| **AI Engineering** | OpenAI APIs, RAG, pgvector, Vector Search, AI Agents, Tool Calling, LLM Evaluation |
-| **Engineering** | System Design, API Design, Distributed Systems, Agile, Git, Code Review, Debugging |
+**Applied AI**  
+LLM APIs · MCP · Tool Calling · AI Agents · Prompt Design · RAG Concepts · LLM Evaluation
 
----
+**Cloud, data & quality**  
+AWS · Docker · Kubernetes · PostgreSQL · MySQL · MongoDB · Redis · CI/CD · Jest · JUnit · Cypress
 
-## 📫 Reach Out to Me
+### Currently
 
-I'm always happy to connect regarding **software engineering opportunities, technical projects, or engineering conversations**.
+- Building full-stack products with Python, React, Java and Node.js
+- Learning and implementing AI features inside real applications
+- Exploring agent workflows, tool integration, and responsible AI evaluation
+- Open to Full Stack, Software Engineer, AI Engineer + Full Stack, and Applied AI roles
 
-<p>
-  <a href="mailto:rayapati346@gmail.com">
-    <img src="https://img.shields.io/badge/Email-rayapati346%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
+🎓 M.S. in Computer Science · ☁️ AWS Certified Developer – Associate  
+📍 Overland Park, KS · Open to relocation within the U.S.
 
----
+### 📫 Reach Out to Me
 
-<p align="center">
-  <i>Always learning. Always building. Always improving.</i>
-</p>
+I'm always happy to connect regarding **full-stack engineering opportunities, applied AI products, technical projects, and engineering conversations**.
+
+- **Portfolio:** https://rayapati-professional-ai.lovable.app/
+- **LinkedIn:** https://www.linkedin.com/in/rayapati1203/
+- **GitHub:** https://github.com/rayapati1200
+
+*Always learning. Always building. Always improving.*
